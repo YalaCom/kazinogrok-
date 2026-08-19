@@ -1,0 +1,6 @@
+name = "kazinogrok"
+main = "src/index.ts"
+compatibility_date = "2025-05-25"
+
+[vars]
+# BOT_TOKEN will be set as a secret
